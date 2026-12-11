@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coachfront demo sites</title>
+<meta name="description" content="Example websites with online booking for personal trainers, gyms and coaches, built by Coachfront.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+:root { --ink: #14170F; --paper: #F7F8F2; --lime: #C6F432; --muted: #565B4E; --line: #DADDD0; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 17px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: var(--paper); }
+a { color: inherit; }
+.wrap { max-width: 1000px; margin: 0 auto; padding: 0 1.25rem; }
+header { background: var(--ink); color: #fff; padding: 1rem 0; }
+header .wrap { display: flex; align-items: center; gap: .6rem; font-weight: 800; letter-spacing: -.01em; }
+header img { width: 30px; height: 30px; }
+.hero { padding: 3rem 0 1.5rem; }
+h1 { font-size: clamp(2rem, 5vw, 3rem); line-height: 1.1; letter-spacing: -.03em; margin: 0 0 .75rem; }
+.lead { font-size: 1.15rem; color: var(--muted); max-width: 46rem; margin: 0; }
+.note { margin-top: 1rem; padding: .7rem .9rem; border: 1px solid var(--line); border-radius: 12px; background: #fff; font-size: .95rem; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; margin: 1.5rem 0 2.5rem; }
+.card { background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 1.25rem; display: flex; flex-direction: column; gap: .5rem; }
+.kicker { font-size: .8rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+.card h2 { margin: 0; font-size: 1.3rem; letter-spacing: -.01em; }
+.card p { margin: 0; color: var(--muted); flex: 1; }
+.btn { display: inline-block; margin-top: .5rem; background: var(--lime); color: var(--ink); font-weight: 700; text-decoration: none; padding: .7rem 1rem; border-radius: 10px; text-align: center; }
+.btn:focus-visible, a:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+h3 { font-size: 1.3rem; margin: 0 0 .75rem; }
+ul.feat { padding-left: 1.2rem; margin: 0 0 2rem; }
+table { border-collapse: collapse; width: 100%; background: #fff; border-radius: 12px; overflow: hidden; border: 1px solid var(--line); }
+th, td { text-align: left; padding: .6rem .8rem; border-bottom: 1px solid var(--line); }
+th { font-size: .85rem; color: var(--muted); }
+footer { margin: 2.5rem 0 2rem; color: var(--muted); font-size: .9rem; }
+</style>
+</head>
+<body>
+<header><div class="wrap"><img src="favicon.svg" alt="" width="30" height="30"> Coachfront</div></header>
+<main class="wrap">
+  <section class="hero">
+    <h1>Websites that book clients for you</h1>
+    <p class="lead">Coachfront builds and runs websites for personal trainers, independent gyms and coaches: online booking from your real hours, and an instant reply to every inquiry.</p>
+    <p class="note"><strong>These are demo sites for fictional businesses.</strong> Try booking a session on your phone: it works end to end, but nothing is sent and no information is stored.</p>
+  </section>
+  <section class="cards" aria-label="Demo sites">
+    <article class="card">
+      <span class="kicker">Personal trainer</span>
+      <h2>Jordan Vale Strength</h2>
+      <p>A one-page site for a solo trainer: services with prices and online booking for a free intro or a full session.</p>
+      <a class="btn" href="demo-trainer/">Open the demo<span style="position:absolute;left:-9999px">: Jordan Vale Strength</span></a>
+    </article>
+    <article class="card">
+      <span class="kicker">Independent gym</span>
+      <h2>Halden Barbell Club</h2>
+      <p>Class timetable, memberships and coaches, with spots booked per class.</p>
+      <a class="btn" href="demo-gym/">Open the demo<span style="position:absolute;left:-9999px">: Halden Barbell Club</span></a>
+    </article>
+    <article class="card">
+      <span class="kicker">Online coach</span>
+      <h2>Ava Marsh Coaching</h2>
+      <p>Coaching programs, an application form and booking for a free discovery call.</p>
+      <a class="btn" href="demo-coach/">Open the demo<span style="position:absolute;left:-9999px">: Ava Marsh Coaching</span></a>
+    </article>
+  </section>
+  <section>
+    <h3>What you get</h3>
+    <ul class="feat">
+      <li>A fast, mobile-first site with your services, prices, story and photos</li>
+      <li>Online booking with confirmations and reminders, based on the hours you set</li>
+      <li>An instant auto-reply to every inquiry, plus follow-up if they go quiet</li>
+      <li>Hosting, updates and a monthly report included. No contract; cancel with 30 days' notice.</li>
+    </ul>
+    <h3>Pricing</h3>
+    <table>
+      <thead><tr><th scope="col">Plan</th><th scope="col">Setup</th><th scope="col">Monthly</th></tr></thead>
+      <tbody>
+        <tr><td>Starter</td><td>$199</td><td>$79</td></tr>
+        <tr><td>Core</td><td>$299</td><td>$129</td></tr>
+        <tr><td>Studio</td><td>$499</td><td>$199</td></tr>
+        <tr><td>Founding client (Core), first 5 clients</td><td>$99</td><td>$99</td></tr>
+      </tbody>
+    </table>
+  </section>
+  <footer>Interested? Reply to the email you received from us and we'll set up a quick call. &copy; 2026 Coachfront</footer>
+</main>
+</body>
+</html>
